@@ -1,0 +1,10 @@
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/controller/QueueController.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/dto/TicketRequest.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/model/Branch.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/model/Ticket.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/SafeQueueApplication.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/repository/BranchRepository.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/service/QueueService.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/dto/TicketResponse.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/repository/TicketRepository.java
+/Users/carolbogo/safe_queue/safe_queue_backend/src/main/java/com/safequeue/config/FirebaseConfig.java

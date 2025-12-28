@@ -1,0 +1,30 @@
+safe-queue-root/
+│
+├── safe_queue_mobile/          # Flutter Application (Frontend)
+│   ├── lib/
+│   │   ├── core/               # App-wide constants/themes/utils
+│   │   ├── data/               # SQLite and Firebase Repositories
+│   │   ├── domain/             # Ticket & Branch Models
+│   │   ├── providers/          # State Management (Provider/Bloc)
+│   │   └── presentation/       # UI Screens (Home, Queue, History)
+│   └── pubspec.yaml
+│
+├── safe-queue-backend/         # Java Spring Boot (Authority)
+│   ├── src/main/java/com/safequeue/
+│   │   ├── controller/         # REST API Endpoints
+│   │   ├── service/            # Concurrency logic & Firebase updates
+│   │   ├── repository/         # DB interfaces (with @Lock)
+│   │   ├── model/              # Hibernate Entities
+│   │   └── config/             # Firebase Admin SDK & Security setup
+│   ├── src/main/resources/     # application.properties & Firebase Keys
+│   └── pom.xml
+│
+├── safe-queue-analytics/       # Python Microservice (Intelligence)
+│   ├── main.py                 # FastAPI / Script Entry
+│   ├── predictor.py            # Wait-time algorithms
+│   ├── db_sync.py              # Firebase listener
+│   └── requirements.txt
+│
+└── docker-compose.yml          # Optional: To run Java & DB locally
+
+safe-queue-765f3

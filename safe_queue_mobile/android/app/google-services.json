@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705951496958",
+    "project_id": "safe-queue-765f3",
+    "storage_bucket": "safe-queue-765f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705951496958:android:9cbebe1c01bb3411d583af",
+        "android_client_info": {
+          "package_name": "com.example.safe_queue_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIPWy2qkK6mkeIKgmt-jg8dHak8jmSu2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
